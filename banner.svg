@@ -1,25 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-label="Dictionary entry. Misha Punj, noun: full-stack developer in Oakville, Ontario.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="A dictionary page with one entry highlighted. Misha Punj, noun: full-stack developer in Oakville, Ontario.">
 <style>
-text{font-family:Georgia,'Times New Roman',serif;fill:#1d1740}
-.g{font-size:22px;font-style:italic;fill:#5b50a8}
-.d{font-size:28px}.i{font-style:italic;fill:#5b50a8}.n{font-weight:700}
-.r{animation:r .7s ease-out both}
-.r2{animation-delay:.9s}.r3{animation-delay:1.5s}.r4{animation-delay:2.1s}
-.h{transform-origin:64px 0;animation:h .9s ease-out .2s both}
-@keyframes r{from{opacity:0;transform:translateY(8px)}}
+text{font-family:Georgia,'Times New Roman',serif;fill:#1b1a24;font-size:21px}
+.b{font-weight:700}.i{font-style:italic}.e{font-size:29px}
+.f text{fill:#65636f}
+.h{transform-origin:408px 0;animation:h 1s ease-out .4s both}
 @keyframes h{from{transform:scaleX(0)}}
-@media (prefers-reduced-motion:reduce){.r,.h{animation:none}}
+@media (prefers-reduced-motion:reduce){.h{animation:none}}
 </style>
-<rect width="1200" height="460" rx="14" fill="#e4e0fa"/>
-<text x="64" y="52" class="g">mise à jour</text>
-<text x="1136" y="52" class="g" text-anchor="end">mission</text>
-<path d="M64 70H1136" stroke="#1d1740" stroke-width="2"/>
-<rect x="58" y="128" width="410" height="40" fill="#ffd84d" class="h"/>
-<text x="64" y="162" font-size="78" font-weight="700">Misha Punj</text>
-<text x="64" y="212" class="d i">n. f. · développeuse full-stack · Oakville, Ontario</text>
-<g class="r r2"><text x="64" y="276" class="d"><tspan class="n">1.</tspan> Builds business software in C# and .NET.</text></g>
-<g class="r r3"><text x="64" y="324" class="d"><tspan class="n">2.</tspan> After hours, switches to React, Java and Spring Boot.</text></g>
-<g class="r r4"><text x="64" y="372" class="d"><tspan class="n">3.</tspan> Learning French, so she made an app for it.</text>
-<text x="64" y="420" class="d i">Ex. « Petit à petit, Misha construit. »</text></g>
-<g fill="#8b85d6"><rect x="966" y="128" width="34" height="120"/><rect x="1034" y="128" width="34" height="120"/><rect x="1102" y="128" width="34" height="120"/><rect x="966" y="214" width="170" height="34"/></g>
+<rect width="1200" height="520" fill="#faf9f7"/>
+<text x="48" y="48" class="b">merge conflict</text>
+<text x="600" y="48" text-anchor="middle">404</text>
+<text x="1152" y="48" class="b" text-anchor="end">mock</text>
+<path d="M48 66H1152M376 90V484" stroke="#1b1a24" fill="none"/>
+<g class="f">
+<text x="48" y="112"><tspan class="b">merge conflict</tspan> <tspan class="i">n.</tspan></text>
+<text x="48" y="140">Two good ideas,</text>
+<text x="48" y="168">one line of code.</text>
+<text x="48" y="224"><tspan class="b">migration</tspan> <tspan class="i">n.</tspan></text>
+<text x="48" y="252">A change to a database.</text>
+<text x="48" y="280">Best rehearsed first.</text>
+<text x="48" y="336"><tspan class="b">minor change</tspan> <tspan class="i">n.</tspan></text>
+<text x="48" y="364">No confirmed sightings.</text>
+</g>
+<rect x="402" y="118" width="478" height="46" fill="#ffe14a" class="h"/>
+<text x="408" y="158" class="b" style="font-size:80px" textLength="462" lengthAdjust="spacingAndGlyphs">Misha Punj</text>
+<text x="408" y="206" class="e i">n. Full-stack developer. Oakville, Ontario.</text>
+<text x="408" y="262" class="e"><tspan class="b">1.</tspan> Builds business software in C# and .NET.</text>
+<text x="408" y="304" class="e"><tspan class="b">2.</tspan> After hours, switches to React, Java and Spring Boot.</text>
+<text x="408" y="346" class="e"><tspan class="b">3.</tspan> Makes apps she actually uses herself.</text>
+<g class="f">
+<text x="408" y="424"><tspan class="b">mitten</tspan> <tspan class="i">n.</tspan></text>
+<text x="408" y="452">Essential developer equipment</text>
+<text x="408" y="480">in Ontario, November to April.</text>
+<text x="790" y="424"><tspan class="b">mock</tspan> <tspan class="i">n.</tspan></text>
+<text x="790" y="452">In testing, a stand-in that</text>
+<text x="790" y="480">always says what you want.</text>
+</g>
 </svg>
