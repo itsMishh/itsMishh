@@ -25,8 +25,8 @@ text{font-family:Georgia,'Times New Roman',serif;fill:#1b1a24;font-size:21px}
 <rect x="402" y="118" width="478" height="46" fill="#ffe14a" class="h"/>
 <text x="408" y="158" class="b" style="font-size:80px" textLength="462" lengthAdjust="spacingAndGlyphs">Misha Punj</text>
 <text x="408" y="206" class="e i">n. Full-stack developer. Oakville, Ontario.</text>
-<text x="408" y="262" class="e"><tspan class="b">1.</tspan> Builds business software in C# and .NET.</text>
-<text x="408" y="304" class="e"><tspan class="b">2.</tspan> After hours, switches to React, Java and Spring Boot.</text>
+<text x="408" y="262" class="e"><tspan class="b">1.</tspan> Builds software that handles money.</text>
+<text x="408" y="304" class="e"><tspan class="b">2.</tspan> C# and .NET at work, Java and Spring Boot after hours.</text>
 <text x="408" y="346" class="e"><tspan class="b">3.</tspan> Makes apps she actually uses herself.</text>
 <g class="f">
 <text x="408" y="424"><tspan class="b">mitten</tspan> <tspan class="i">n.</tspan></text>
