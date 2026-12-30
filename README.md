@@ -1,27 +1,19 @@
-<a href="https://www.mishapunj.com"><img src="./banner.svg" alt="A dictionary page with one entry highlighted. Misha Punj: full-stack developer in Oakville, Ontario. Builds software that handles money." width="100%"></a>
+<a href="https://www.mishapunj.com"><img src="./map.svg" alt="A transit map of Misha Punj's work. The work line runs from C#, .NET, SQL Server and REST APIs to accounting, integrations and secure APIs. The after-hours line runs from Java, Spring Boot, PostgreSQL and React to pennySO, Le Langue Buddy and her portfolio." width="100%"></a>
 
 [Portfolio](https://www.mishapunj.com) / [Résumé](https://www.mishapunj.com/resume) / [LinkedIn](https://www.linkedin.com/in/misha-punj) / [Email](mailto:itsmisha101@gmail.com)
 
-<br>
+### At work
 
-**build** *v.* To make something you'd use yourself.
+I build software that handles money: an accounting module with double-entry bookkeeping, a two-way QuickBooks integration, and the APIs and screens around them. Mostly C#, .NET and SQL Server.
 
-> **[pennySO](https://www.mishapunj.com/projects/pennyso)** is a budgeting app that works like envelopes: give each category a limit and watch it fill up. Amounts are never floating-point numbers, and logins live in a separate database from transactions. Java, Spring Boot, PostgreSQL, TypeScript.
->
-> **[Le Langue Buddy](https://www.mishapunj.com/projects/le-langue-buddy)** is a French study app with a phrase dictionary, a daily writing page and a study streak. The streak follows your local date instead of the server's, so it never resets at the wrong hour. React, Node.js, PostgreSQL. [Try it](https://le-langue-buddy.vercel.app)
->
-> **[mishapunj.com](https://github.com/itsMishh/portfolio)** is my portfolio, built with Astro and Tailwind. Tap a skill there and it shows you where I've used it.
+### After hours
 
-<br>
+**[pennySO](https://github.com/itsMishh/expense-tracker)** is a budgeting app that works like envelopes: give each category a limit and watch it fill up. The API is Java and Spring Boot on PostgreSQL, tested against a real database. [Why I built it this way](https://www.mishapunj.com/projects/pennyso)
 
-**tool** *n.* Something you stop noticing once you know it well.
+**[Le Langue Buddy](https://le-langue-buddy.vercel.app)** is a French study app with a phrase dictionary, a daily writing page and a study streak. React, Node.js and PostgreSQL. [How it works](https://www.mishapunj.com/projects/le-langue-buddy)
 
-> *At work:* C#, .NET, ASP.NET MVC, SQL Server, REST APIs, SignalR, Azure DevOps
->
-> *At home:* Java, Spring Boot, React, TypeScript, Node.js, PostgreSQL, Docker
+**[mishapunj.com](https://github.com/itsMishh/portfolio)** is my portfolio. Tap a skill and it shows you where I've used it.
 
-<br>
+### Getting there
 
-**review** *v.* To read it again, properly this time.
-
-> I use Claude Code, Codex and Copilot, on these projects too. I write the spec before they start, then check what comes back for correctness and security.
+I use Claude Code, Codex and Copilot, on these projects too. I write the spec before they start, then check what comes back for correctness and security.
