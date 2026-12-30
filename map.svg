@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-label="A transit map with two lines, work and after hours, meeting at Misha Punj, full-stack developer.">
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;fill:#dbe1ea}@media (prefers-reduced-motion:reduce){.train{display:none}}</style>
+<rect width="1200" height="480" fill="#11151c"/>
+<text x="64" y="94" style="font-size:60px;font-weight:700;fill:#fff">Misha Punj</text>
+<text x="66" y="134" style="font-size:24px;fill:#aab3c0">Full-stack developer. Two lines, one stop.</text>
+<path d="M868 76h36" stroke="#35b8a6" stroke-width="9"/><text x="918" y="82">At work</text>
+<path d="M868 112h36" stroke="#ff8f4a" stroke-width="9"/><text x="918" y="118">After hours</text>
+<path d="M96 250H510L580 320H700L770 250H1100" fill="none" stroke="#35b8a6" stroke-width="11" stroke-linejoin="round"/>
+<path d="M96 404H510L580 334H700L770 404H1110" fill="none" stroke="#ff8f4a" stroke-width="11" stroke-linejoin="round"/>
+<circle cx="96" cy="250" r="10" fill="#11151c" stroke="#35b8a6" stroke-width="5"/><text x="96" y="224" text-anchor="middle">C#</text>
+<circle cx="206" cy="250" r="10" fill="#11151c" stroke="#35b8a6" stroke-width="5"/><text x="206" y="224" text-anchor="middle">.NET</text>
+<circle cx="330" cy="250" r="10" fill="#11151c" stroke="#35b8a6" stroke-width="5"/><text x="330" y="224" text-anchor="middle">SQL Server</text>
+<circle cx="468" cy="250" r="10" fill="#11151c" stroke="#35b8a6" stroke-width="5"/><text x="468" y="224" text-anchor="middle">REST APIs</text>
+<circle cx="806" cy="250" r="10" fill="#11151c" stroke="#35b8a6" stroke-width="5"/><text x="806" y="224" text-anchor="middle">Accounting</text>
+<circle cx="954" cy="250" r="10" fill="#11151c" stroke="#35b8a6" stroke-width="5"/><text x="954" y="224" text-anchor="middle">Integrations</text>
+<circle cx="1100" cy="250" r="10" fill="#11151c" stroke="#35b8a6" stroke-width="5"/><text x="1100" y="224" text-anchor="middle">Secure APIs</text>
+<circle cx="96" cy="404" r="10" fill="#11151c" stroke="#ff8f4a" stroke-width="5"/><text x="96" y="446" text-anchor="middle">Java</text>
+<circle cx="216" cy="404" r="10" fill="#11151c" stroke="#ff8f4a" stroke-width="5"/><text x="216" y="446" text-anchor="middle">Spring Boot</text>
+<circle cx="346" cy="404" r="10" fill="#11151c" stroke="#ff8f4a" stroke-width="5"/><text x="346" y="446" text-anchor="middle">PostgreSQL</text>
+<circle cx="468" cy="404" r="10" fill="#11151c" stroke="#ff8f4a" stroke-width="5"/><text x="468" y="446" text-anchor="middle">React</text>
+<circle cx="806" cy="404" r="10" fill="#11151c" stroke="#ff8f4a" stroke-width="5"/><text x="806" y="446" text-anchor="middle">pennySO</text>
+<circle cx="954" cy="404" r="10" fill="#11151c" stroke="#ff8f4a" stroke-width="5"/><text x="954" y="446" text-anchor="middle">Le Langue Buddy</text>
+<circle cx="1110" cy="404" r="10" fill="#11151c" stroke="#ff8f4a" stroke-width="5"/><text x="1110" y="446" text-anchor="middle">Portfolio</text>
+<rect x="596" y="304" width="88" height="46" rx="23" fill="#11151c" stroke="#fff" stroke-width="5"/>
+<text x="640" y="286" text-anchor="middle" style="font-weight:700;fill:#fff">You are here</text>
+<circle class="train" r="6" fill="#fff"><animateMotion dur="11s" repeatCount="indefinite" path="M96 250H510L580 320H700L770 250H1100"/></circle>
+<circle class="train" r="6" fill="#fff"><animateMotion dur="11s" begin="-5s" repeatCount="indefinite" path="M96 404H510L580 334H700L770 404H1110"/></circle>
+</svg>
