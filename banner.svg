@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-label="Dictionary entry. Misha Punj, noun: full-stack developer in Oakville, Ontario.">
+<style>
+text{font-family:Georgia,'Times New Roman',serif;fill:#1d1740}
+.g{font-size:22px;font-style:italic;fill:#5b50a8}
+.d{font-size:28px}.i{font-style:italic;fill:#5b50a8}.n{font-weight:700}
+.r{animation:r .7s ease-out both}
+.r2{animation-delay:.9s}.r3{animation-delay:1.5s}.r4{animation-delay:2.1s}
+.h{transform-origin:64px 0;animation:h .9s ease-out .2s both}
+@keyframes r{from{opacity:0;transform:translateY(8px)}}
+@keyframes h{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.r,.h{animation:none}}
+</style>
+<rect width="1200" height="460" rx="14" fill="#e4e0fa"/>
+<text x="64" y="52" class="g">mise à jour</text>
+<text x="1136" y="52" class="g" text-anchor="end">mission</text>
+<path d="M64 70H1136" stroke="#1d1740" stroke-width="2"/>
+<rect x="58" y="128" width="410" height="40" fill="#ffd84d" class="h"/>
+<text x="64" y="162" font-size="78" font-weight="700">Misha Punj</text>
+<text x="64" y="212" class="d i">n. f. · développeuse full-stack · Oakville, Ontario</text>
+<g class="r r2"><text x="64" y="276" class="d"><tspan class="n">1.</tspan> Builds business software in C# and .NET.</text></g>
+<g class="r r3"><text x="64" y="324" class="d"><tspan class="n">2.</tspan> After hours, switches to React, Java and Spring Boot.</text></g>
+<g class="r r4"><text x="64" y="372" class="d"><tspan class="n">3.</tspan> Learning French, so she made an app for it.</text>
+<text x="64" y="420" class="d i">Ex. « Petit à petit, Misha construit. »</text></g>
+<g fill="#8b85d6"><rect x="966" y="128" width="34" height="120"/><rect x="1034" y="128" width="34" height="120"/><rect x="1102" y="128" width="34" height="120"/><rect x="966" y="214" width="170" height="34"/></g>
+</svg>
