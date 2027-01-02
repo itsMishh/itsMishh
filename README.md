@@ -8,7 +8,7 @@ I build software that handles money: an accounting module with double-entry book
 
 ### After hours
 
-**[pennySO](https://github.com/itsMishh/expense-tracker)** is a budgeting app that works like envelopes: give each category a limit and watch it fill up. The API is Java and Spring Boot on PostgreSQL, tested against a real database. [Why I built it this way](https://www.mishapunj.com/projects/pennyso)
+**[pennySO](https://github.com/itsMishh/pennySO)** is a budgeting app that works like envelopes: give each category a limit and watch it fill up. The API is Java and Spring Boot on PostgreSQL, tested against a real database. [Why I built it this way](https://www.mishapunj.com/projects/pennyso)
 
 **[Le Langue Buddy](https://le-langue-buddy.vercel.app)** is a French study app with a phrase dictionary, a daily writing page and a study streak. React, Node.js and PostgreSQL. [How it works](https://www.mishapunj.com/projects/le-langue-buddy)
 
